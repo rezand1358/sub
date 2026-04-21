@@ -1,13 +1,1 @@
-# Logs
-logs
-*.log
-
-# Dependency directories
-node_modules/
-
-# other
-.old
-.wrangler
-dist/
-resources/.local/
-package-lock.json
+Nothing should be ignored based on the provided file changes. The only added file is `EducationalPlatform.tsx`, which is a source code file and should not be ignored.
